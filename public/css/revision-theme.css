@@ -1,0 +1,118 @@
+:root {
+    --revision-paper: #faf9f6;
+    --revision-ink: #252a29;
+    --revision-muted: #737973;
+    --revision-line: #e4e7e0;
+    --revision-wine: #742e37;
+    --revision-wine-dark: #5b222a;
+    --revision-wine-pale: #f8eaea;
+}
+
+body.bg-slate-950 {
+    background: var(--revision-paper) !important;
+    color: var(--revision-ink) !important;
+}
+
+.bg-slate-950,
+[class~="bg-slate-950/50"] {
+    background-color: #f6f6f2 !important;
+}
+
+.bg-slate-900 {
+    background-color: #fff !important;
+}
+
+aside.bg-slate-900 {
+    background-color: #f0f1ed !important;
+}
+
+.bg-slate-800 {
+    background-color: #f1f3ed !important;
+}
+
+[class~="hover:bg-slate-800"]:hover,
+[class~="hover:bg-slate-700"]:hover,
+[class~="hover:bg-slate-800/40"]:hover {
+    background-color: #f6e8e6 !important;
+}
+
+.border-slate-800,
+.border-slate-700,
+[class~="border-slate-800/60"] {
+    border-color: var(--revision-line) !important;
+}
+
+.text-slate-100,
+.text-slate-200,
+.text-slate-300,
+.text-white {
+    color: var(--revision-ink) !important;
+}
+
+.text-slate-400,
+.text-slate-500 {
+    color: var(--revision-muted) !important;
+}
+
+.bg-indigo-600 {
+    background-color: var(--revision-wine) !important;
+}
+
+.bg-red-700 {
+    background-color: var(--revision-wine) !important;
+}
+
+.border-red-700,
+.text-red-700 {
+    border-color: var(--revision-wine) !important;
+    color: var(--revision-wine) !important;
+}
+
+[class~="hover:bg-indigo-500"]:hover {
+    background-color: var(--revision-wine-dark) !important;
+}
+
+.text-indigo-300,
+.text-indigo-400 {
+    color: var(--revision-wine) !important;
+}
+
+.border-indigo-500,
+[class~="focus:ring-indigo-500"]:focus {
+    --tw-ring-color: var(--revision-wine) !important;
+    border-color: var(--revision-wine) !important;
+}
+
+.bg-indigo-600.text-white,
+.bg-indigo-600 .text-white,
+.bg-red-700.text-white {
+    color: #fff !important;
+}
+
+[class~="bg-red-900/50"],
+[class~="bg-red-600/20"] {
+    background-color: var(--revision-wine-pale) !important;
+}
+
+.text-red-200,
+.text-red-300,
+.text-red-400 {
+    color: #9b3a37 !important;
+}
+
+.border-red-700,
+[class~="border-red-600/40"] {
+    border-color: #b8898e !important;
+}
+
+.text-emerald-400 {
+    color: #386451 !important;
+}
+
+.text-amber-400 {
+    color: #92631e !important;
+}
+
+.text-sky-400 {
+    color: #52728b !important;
+}

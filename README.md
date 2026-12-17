@@ -6,6 +6,16 @@ El módulo permite seguir una solicitud de revisión desde la bandeja del asiste
 
 ## Capturas / Demo
 
+Capturas del módulo de Revisión y Consejo en el sistema integrado de la UEES, con solicitudes de prueba.
+
+![Bandeja de solicitudes del asistente](docs/screenshots/main.png)
+
+![Bandeja del director](docs/screenshots/director.png)
+
+![Agendas del Consejo](docs/screenshots/agendas.png)
+
+![Resoluciones](docs/screenshots/resoluciones.png)
+
 Prueba el recorrido con datos de demostración en una base local.
 
 1. Abre [la bandeja del asistente](http://127.0.0.1:8000/revision/asistente). Filtra por **Revisión de Calificación** y estado **Enviado**.

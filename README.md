@@ -1,8 +1,10 @@
 # Módulo 3 · Revisión de calificaciones
 
-El módulo permite seguir una solicitud de revisión desde la bandeja del asistente hasta la decisión del director. Forma parte del proyecto integrador de gestión académica.
+Materia: Lenguajes de Programación | Periodo: 2026-2 | Estado: En desarrollo
 
-[Portafolio de Briana Chang](https://brichang625.github.io/) · [Historial](https://github.com/brichang625/modulo3_pryct/commits)
+## Equipo de trabajo
+
+[Briana Chang](https://github.com/brichang625) · Grupo 3, Revisión y Consejo. [Integrantes y aportes del sistema integrado](https://github.com/sandbox-lab-david/proyecto-integrador#créditos).
 
 ## Capturas / Demo
 
@@ -16,7 +18,7 @@ Capturas del módulo de Revisión y Consejo en el sistema integrado de la UEES, 
 
 ![Resoluciones](docs/screenshots/resoluciones.png)
 
-Prueba el recorrido con datos de demostración en una base local.
+Las capturas corresponden al sistema integrado. Para la versión de este repositorio, prueba el recorrido con datos de demostración en una base local.
 
 1. Abre [la bandeja del asistente](http://127.0.0.1:8000/revision/asistente). Filtra por **Revisión de Calificación** y estado **Enviado**.
 2. Abre una solicitud y revisa su detalle. Si la remites al director, comprueba que figure como **Pendiente Director**.
@@ -61,12 +63,20 @@ Abre [la aplicación local](http://127.0.0.1:8000) y sigue la demo. Ejecuta la c
 ## Métricas de Progreso
 
 | Indicador | Valor |
-|---|---|
-| Commits al actualizar este README | 2 |
-| Issues / PRs fusionados | 0 / 0 |
+|---|---:|
+| [Commits totales](https://github.com/brichang625/modulo3_pryct/commits/main/) | 4 |
+| [Issues](https://github.com/brichang625/modulo3_pryct/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/brichang625/modulo3_pryct/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
 | Cobertura de pruebas | Sin medir |
-| Última actualización | 2026-12-16 |
+| Última actualización | 2026-12-17 |
+
+Rama `main`. Incluye la integración de esta documentación.
 
 ## Reflexión y Aprendizajes
 
-La bandeja de entrada filtra por estado. Por eso, una solicitud que se remite al director puede desaparecer de la vista inicial aunque siga guardada. Buscar el mismo identificador con el nuevo filtro permite distinguir un cambio de estado de una pérdida de datos.\n\nEl controlador comprueba que el caso esté pendiente antes de aceptar la decisión. Una prueba útil sería enviar dos decisiones para el mismo caso y verificar que la segunda no sobrescriba la primera.
+- **Habilidades desarrolladas.** Aprendí a representar un trámite como una secuencia de estados y a separar las acciones del asistente de las del director.
+
+- **Qué funcionó bien.** Al seguir el mismo identificador entre bandejas entendí por qué una solicitud desaparece del filtro inicial después de remitirla.
+
+- **Qué se podría mejorar.** Añadiría una prueba que envíe dos decisiones sobre el mismo expediente y confirme que la segunda no sobrescribe la primera.
+
+- **Conceptos clave aplicados.** Validación, control de flujo, consultas filtradas y separación entre controladores y vistas.
